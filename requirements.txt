@@ -1,0 +1,18 @@
+# Python 3.10+ required
+
+# Core Testing Framework
+pytest==7.4.3
+selenium==4.16.0
+
+# Test Reporting
+pytest-html==4.1.1
+pytest-metadata==3.0.0
+
+# WebDriver Management
+webdriver-manager==4.0.1
+
+# Logging Enhancement
+colorlog==6.8.0
+
+# Configuration
+python-dotenv==1.0.0
